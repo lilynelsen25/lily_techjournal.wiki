@@ -8,4 +8,4 @@
 ## Commands
 * [[ipconfig]]
 * [[tracert]]
-* [[nslookup
+* [[nslookup]]
