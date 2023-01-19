@@ -5,3 +5,7 @@
 ***
 
 # Topics
+## Commands
+* [[ipconfig]]
+* [[tracert]]
+* [[nslookup
