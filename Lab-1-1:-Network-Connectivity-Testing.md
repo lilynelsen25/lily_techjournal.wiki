@@ -25,4 +25,30 @@
 
 ## ping
 
-![ping of the computer's IPV4 address](https://drive.google.com/file/d/11L2Yg-J2H2RIAd4fUbzq6jdPiHYxhF7U/view?usp=sharing)
+***
+
+# Lab Work: Part 2
+
+## tracert
+
+**Hop Number:** 13
+
+**Names of Routers:**
+1. 172.16.250.254
+2. 112-0-0-10.champlain.edu [10.0.0.112]
+3. 10.0.2.2
+4. 204.13.40.101
+5. 65-183-130-25-static.burlingtontelecom.net [65.183.130.25]
+6. 15169-dc10.equinix.com [206.126.237.242]
+7. 108.170.246.67
+8. 142.251.49.187
+9. 142.251.69.20
+10. 142.251.69.0
+11. 108.170.248.97
+12. 142.251.53.151
+13. lga34s40-in-f4.1e100.net [142.251.41.4]
+
+## nslookup
+
+**IP Addresses Assigned to bing.com:** 3
+**Addresses Assigned to www.champlain.edu:** 1
