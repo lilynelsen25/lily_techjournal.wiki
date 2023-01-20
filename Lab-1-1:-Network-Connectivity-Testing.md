@@ -17,3 +17,12 @@
 
 **Default Gateway:** 172.16.250.250
 
+## ipconfig /all
+
+**Physical Address (MAC Address):** 04-D4-C4-02-F4-FD
+
+**DNS Servers:** 216.93.145.253, 216.93.145.247
+
+## ping
+
+![](file:///C:/Users/l_nel/Downloads/Picture1.png)
