@@ -25,4 +25,4 @@
 
 ## ping
 
-<iframe src="https://drive.google.com/file/d/11L2Yg-J2H2RIAd4fUbzq6jdPiHYxhF7U/preview" width="640" height="480" allow="autoplay"></iframe>
+![ping of the computer's IPV4 address](https://drive.google.com/file/d/11L2Yg-J2H2RIAd4fUbzq6jdPiHYxhF7U/view?usp=sharing)
