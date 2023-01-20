@@ -9,3 +9,4 @@
 * [[ipconfig]]
 * [[tracert]]
 * [[nslookup]]
+* [[ping]]
