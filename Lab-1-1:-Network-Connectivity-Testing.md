@@ -12,5 +12,8 @@
 ## Ethernet Adapter (ipconfig):
 
 **IPV4 Address:** 172.16.250.139
+
 **Subnet Mask:** 255.255.255.0
+
 **Default Gateway:** 172.16.250.250
+
