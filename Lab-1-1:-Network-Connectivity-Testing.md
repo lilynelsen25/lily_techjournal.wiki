@@ -51,4 +51,5 @@
 ## nslookup
 
 **IP Addresses Assigned to bing.com:** 3
+
 **Addresses Assigned to www.champlain.edu:** 1
