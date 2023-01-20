@@ -25,4 +25,4 @@
 
 ## ping
 
-![](file:///C:/Users/l_nel/Downloads/Picture1.png)
+https://drive.google.com/file/d/11L2Yg-J2H2RIAd4fUbzq6jdPiHYxhF7U/view
