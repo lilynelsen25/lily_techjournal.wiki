@@ -1,0 +1,9 @@
+# ipconfig
+
+**Definition:** "Displays all current TCP/IP network configuration values and refreshes Dynamic Host Configuration Protocol (DHCP) and Domain Name System (DNS) settings. Used without parameters, ipconfig displays Internet Protocol version 4 (IPv4) and IPv6 addresses, subnet mask, and default gateway for all adapters." [1]
+
+***
+
+# Sources:
+
+[1] JasonGerend, “ipconfig.” https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig (accessed Jan. 19, 2023).
