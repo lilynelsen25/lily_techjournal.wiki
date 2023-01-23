@@ -27,6 +27,10 @@
 
 ![Picture1](https://user-images.githubusercontent.com/90794089/214137246-f80f5839-90db-4613-8a5a-a023a52a45fa.png)
 
+![Picture2](https://user-images.githubusercontent.com/90794089/214137444-330b675c-2bea-4806-b79f-27ff808ff557.png)
+
+![Picture3](https://user-images.githubusercontent.com/90794089/214137540-7284e009-13e6-4800-87b8-a8d91c2875cf.png)
+
 ***
 
 # Lab Work: Part 2
