@@ -25,6 +25,8 @@
 
 ## ping
 
+![Picture1](https://user-images.githubusercontent.com/90794089/214137246-f80f5839-90db-4613-8a5a-a023a52a45fa.png)
+
 ***
 
 # Lab Work: Part 2
