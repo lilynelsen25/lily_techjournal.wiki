@@ -7,6 +7,10 @@
 # Topics
 ## Glossary
 * [[PacketTracer]]
+* [[Wireshark]]
+* [[LAN]]
+* [[Default Gateway]]
+
 ## Commands
 * [[ipconfig]]
 * [[tracert]]
