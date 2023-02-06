@@ -12,6 +12,7 @@
 
 ### Questions:
 **What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?**
+
 **MAC Address of Workstation NIC:** 4C-ED-FB-44-D1-7E
 
 **MAC Address of Default Gateway Router:** 00-00-5E-00-01-18
