@@ -1,4 +1,4 @@
-# Lily's Tech Journal
+# Lily's Tech Journal's
 ## Course Journal
 * [[NET-150-03]]
 
