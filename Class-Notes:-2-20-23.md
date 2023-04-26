@@ -15,18 +15,33 @@
 * File integrity software checks
 * Encryption → good for data in motion, can be used for data in place
 
-### Different Types of Access Control: 
+## Different Types of Access Control: 
 * Network access – also needs to be restricted, protected, and monitored.
 * System Access – servers,  printers, or any other shared device on the network
 * Data Access – accessing  and modifying files, documents, and databases. Data should be restricted, protected, and monitored.
 
-## Layers:
+### Layers:
 
-* Access must first be granted by administrative policies
-> Roles: Job/Authority
+> Access must first be granted by administrative policies
+* Roles: Job/Authority
 
-* Technical access next
-> Passwords, biometrics, Encryption, Network Access, System Control.
+> Technical access next
+* Passwords, biometrics, Encryption, Network Access, System Control.
 
-* Physical Access
-> Network segmentation, Perimeter Security, Fences, CCTV, drawbridges, moats, etc.
+> Physical Access
+* Network segmentation, Perimeter Security, Fences, CCTV, drawbridges, moats, etc.
+
+### Different Access Control Strategies:
+
+> Discretionary Access Control (DAC)
+* Owner’s discretion.
+      * They should grant permission to access, and exactly what they’re allowed to access.
+* Most common model in Unix/Microsoft
+* “Need to know”
+Access Control Lists
+Mandatory Access Control (MAC)
+Based on clearance levels → not about position 
+Role-Based Access Control (RBAC)
+Roles and responsibilities of an individual working in the organization → best for high employee turnover
+Attribute Based Access Control (ABAC)
+Uses multiple attributes about user and information to create clearances → not as straightforward but can be dynamic & customizable → more sense in modern implementations 
