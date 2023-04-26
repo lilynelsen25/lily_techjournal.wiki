@@ -93,3 +93,33 @@ There’s also Diffie Hellman, and Digital Signature Algorithm
 * Meet-in-the-middle – have both plaintext and ciphertext. Work at encrypting plaintext and decrypting ciphertext.
 * Recreate the key – try to guess random number used to generate encryption key
 * Rubber hose – steal them
+
+# Hashing
+
+* also called message digests
+* use a fixed length hash value to transform the data
+* makes it difficult  for someone to decrypt or change the data without affecting the hash value, thus securing the data from intruders.
+* Hashing functions are one-way mathematical functions that are easy to compute but hard to reverse
+
+## Hashing In Cryptography
+* A hashing function is applied to the message.
+* Result (digest) should be a unique set of values
+* If a slightly different message is sent, a different hash digest is generated.
+* If a message is tampered with , the digests won’t match.
+* The hash function should be fast.
+* Should not be able to get the same digest from two different messages.
+
+### Hashing Algorithms
+* MD5: Message Digest X
+* SHA-1: Secure Hash Algorithm X
+* SHA-256
+
+## Non-Repudiation
+
+* the assurance that someone cannot deny something. 
+* refers to the ability to ensure that a party to a contract or a communication cannot deny the authenticity of their signature on a document or the sending of a message that 
+* they originated.
+* http://searchsecurity.techtarget.com/definition/nonrepudiation
+* means of authentication cannot later be refuted—the user cannot later deny that he or she performed the activity   
+* https://www.us-cert.gov/sites/default/files/publications/infosecuritybasics.pdf
+* **Digital Signatures can be used to ensure non-repudiation**
