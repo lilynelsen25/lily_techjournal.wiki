@@ -5,11 +5,13 @@
 ***
 
 # Glossary
-## Terms & Software
-* [[PacketTracer]]
-* [[Wireshark]]
+## Terms
 * [[LAN]]
 * [[Default Gateway]]
+
+##Software
+* [[PacketTracer]]
+* [[Wireshark]]
 
 ## Commands
 * [[ipconfig]]
