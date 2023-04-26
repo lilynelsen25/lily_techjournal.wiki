@@ -1,4 +1,11 @@
 # Observing LAN Activity
+**Objectives:** Understand the role of MAC addresses in LAN communication. Observe ARP communication. Introduce basic features of Wireshark and traffic analysis
+
+**Summary:** Learned how to read and analyze a WireShark packet capture.
+
+**Problems & Troubleshooting:** Learning to read the actual packets was a challenge, but once I figured that out it was smooth sailing.
+
+***
 
 ## Ping Default Gateway
 **Default Gateway IP:** 172.16.250.250
