@@ -35,7 +35,7 @@
 
 > Discretionary Access Control (DAC)
 * Owner’s discretion.
-      * They should grant permission to access, and exactly what they’re allowed to access.
+** They should grant permission to access, and exactly what they’re allowed to access.
 * Most common model in Unix/Microsoft
 * “Need to know”
 Access Control Lists
