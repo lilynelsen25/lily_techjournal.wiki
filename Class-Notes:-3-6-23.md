@@ -30,5 +30,66 @@ So two strangers can talk privately on Internet
 3. Computes the private key component, d, using the equation: d = e-1 mod [(p-1)(q-1)].
 4. The private key is then expressed as (d,n) and the public key is expressed as (e,n).
 5. To encrypt a message, p, the formula is c = p^e mod n where c is the final ciphertext.  To decrypt a message, the formula is p = c^d mod n.
+
 There’s also Diffie Hellman, and Digital Signature Algorithm 
 
+**CIA Triad:** Combination of Public and Private keys can be used to ensure Confidentiality, Authenticity, or both. 
+
+### Advantages of Public Key Cryptography: 
+
+* Another key cannot be derived from one key
+* The confidentiality of the message can be ensured by using the public key cryptography
+* It is possible to establish authentication of the sender by using public key cryptography (digital signature)
+* It is possible to ensure the confidentiality and authentication of the message at the same time
+* It is possible to use public key cryptography for session key exchange
+
+## Symmetric vs. Asymmetric Key Cryptography: 
+
+**Symmetric-Crypto (DES, 3DES, AES)**
+* Efficient (smaller keys / faster encryption) because of simpler operations (e.g. discrete log)
+* Key agreement problem
+* Online
+
+**Asymmetric-Crypto (RSA, ECC)**
+* RSA 1000x slower than DES, more complicated operations (e.g. modular exponentiation)
+* How to publish public keys? Requires PKI / CAs
+* Offline or Online
+
+**A public key infrastructure consists of...**
+* A Certificate Authority (CA) that issues and verifies digital  certificates. A certificate includes the public key or information about  public key
+* A registration Authority (RA) which verifies the user’s authenticity for CA before CA issues
+* a digital certificate
+* A secured storage place to hold the certificates and public keys
+* A certificate management system
+* Hardware, software, policies, procedures, and people used to create, manage, and revoke  digital certificates along with the distribution and storage of the digital certificates
+
+## Certificate Authority
+
+* Responsible for issuing certificates. 
+* Issues the digital certificate based on the recommendation of RA. 
+* Digital certificate is signed by the CA using its own private key.
+* The CA issues the certificate which contains the public key of the party who owns the certificate. 
+* Can issue a certificate only  after it confirms all the credentials to prove your identity. Once identity is proved, it stamps the certificate to prevent Modifications of the details contained in the certificate
+* Trusted third party: CA verifies people’s identities
+* Authenticates Bob & creates public key certificate (binds Bob’s identity to his public key)
+* CA also revokes keys and certificates → Certificate Revocation List: compromised keys
+* Public Key Infrastructure (PKI): CA + everything required for public key encryption
+
+### Digital Certificate
+
+* Provides an electronic identity to conduct secure transactions by providing your identity (authentication). It is similar to a passport or driver’s license. 
+* An organization can provide authentication for all the transactions. 
+* Assures identity among all the parties involved in the transactions. 
+* Uses public key cryptography to verify the integrity of the certificate itself.
+* Common format of digital certificate defined by the CCITT X.509 standard. 
+
+## Cryptanalytic Attacks
+* Ciphertext-only  try algorithm different cyphertext to find patterns 
+* Known-plaintext, able to deduce algorithm from plaintext and ciphertext
+* Chosen-plaintext – able to select plaintext
+* Chosen-ciphertext – able to decrypt chosen ciphertext
+* Brute force vs. dictionary attacks 
+* Man-in-the-middle – sniff encryption key
+* Meet-in-the-middle – have both plaintext and ciphertext. Work at encrypting plaintext and decrypting ciphertext.
+* Recreate the key – try to guess random number used to generate encryption key
+* Rubber hose – steal them
