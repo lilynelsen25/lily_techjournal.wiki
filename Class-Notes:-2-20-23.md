@@ -63,33 +63,38 @@
 > Network layer of TCP/IP model
 > APT = Advanced Persistent Threat
 
-AAA: Authentication, Authorization, Accounting
-Accounting: measures user resources consumed, carried out by logging session statistics and usage information. Used for authorization control and capacity planning. 
-	→ Uses protocols like RADIUS, TACACS+, or Kerberos to administer access control
+## AAA: 
 
+**Authentication, Authorization, Accounting**
 
+_**Accounting:**_ measures user resources consumed, carried out by logging session statistics and usage information. Used for authorization control and capacity planning. 
+* Uses protocols like RADIUS, TACACS+, or Kerberos to administer access control
 
+### RADIUS: 
 
-RADIUS: Remote Authentication Dial-in-User Service
-Protocol for enabling centralized AAA for network access 
-Supports authentication, authorization, and accounting for remote dial-in access, VPN access, DSL access, and other network access.
-The RADIUS protocol is described in RFC 2865 and RFC 2866.
-Client/server protocol. central RADIUS server authenticates Rclients which try to access the network and its resources. 
-RADIUS server maintains user profiles and server access information in a central database, thus providing better access control security. 
-Allows companies to set up and maintain policies that can be applied to each user and to track resource usage for billing and for recording network statistics.
+Remote Authentication Dial-in-User Service
 
-LDAP and AD:
-Application layer protocol that defines methods to access information
-Stores user information for authentication and authorization
-Stores roles for users
-Clients server model
-AD - Microsoft proprietary LDAP server
+* Protocol for enabling centralized AAA for network access 
+* Supports authentication, authorization, and accounting for remote dial-in access, VPN access, DSL access, and other network access.
+* The RADIUS protocol is described in RFC 2865 and RFC 2866.
+* Client/server protocol. central RADIUS server authenticates Rclients which try to access the network and its resources. 
+* RADIUS server maintains user profiles and server access information in a central database, thus providing better access control security. 
+* Allows companies to set up and maintain policies that can be applied to each user and to track resource usage for billing and for recording network statistics.
 
-IDAM  (Identity and Access Management):
-Framework containing the processes, technologies and policies for managing digital identities and providing authentication and authorization controls to ensure data integrity. 
-Enables a single identity across organizations and partner networks.
-Helps organizations to protect resources from unauthorized access, and to comply with  security regulations. 
-Provides the right information to the right user at the right time.
-Composed of people, processes, and policies to manage user identity and access in an enterprise network.
-Classified into four major categories: authentication, authorization, user management, data management 
-Active Directory (AD), Single Sign-On (SSO), Password Manager, Security Token Services (STS), OAuth, and RBAC are technologies and are related to the implementation of IDAM solutions
+### LDAP and AD:
+
+* Application layer protocol that defines methods to access information
+* Stores user information for authentication and authorization
+* Stores roles for users
+* Clients server model
+* AD - Microsoft proprietary LDAP server
+
+### IDAM (Identity and Access Management):
+
+* Framework containing the processes, technologies and policies for managing digital identities and providing authentication and authorization controls to ensure data integrity. 
+* Enables a single identity across organizations and partner networks.
+* Helps organizations to protect resources from unauthorized access, and to comply with  security regulations. 
+* Provides the right information to the right user at the right time.
+* Composed of people, processes, and policies to manage user identity and access in an enterprise network.
+* Classified into four major categories: authentication, authorization, user management, data management 
+* Active Directory (AD), Single Sign-On (SSO), Password Manager, Security Token Services (STS), OAuth, and RBAC are technologies and are related to the implementation of IDAM solutions
