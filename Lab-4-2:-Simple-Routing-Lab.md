@@ -13,11 +13,11 @@
 ## Questions:
 1. What is a subnet mask?
    
-a. “The subnet mask splits the IP address into the host and network addresses, thereby defining which part of the IP address belongs to the device and which part belongs to the network.” [1]
+> “The subnet mask splits the IP address into the host and network addresses, thereby defining which part of the IP address belongs to the device and which part belongs to the network.” [1]
 
 2. Define “Default Gateway”
    
-a. A piece of a computer that allows other devices on a network to communicate.
+> A piece of a computer that allows other devices on a network to communicate.
 
 ## Deliverables
 
@@ -49,4 +49,4 @@ Outbound packet screenshot.
 
 1. Why does the Destination MAC of the packet arriving at the switch match the Source MAC of the packet leaving the switch?
    
-a. Because they’re from the same device.
+> Because they’re from the same device.
