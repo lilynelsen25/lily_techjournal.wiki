@@ -14,3 +14,31 @@ _Everything is about Data!_
 * Terrorist Organizations: Motivated by destruction
 * Hacktivists: Motivated by moral cause
 * Insiders: Motivated by ignorance or vendetta - think logic bombs from fired employee
+
+Tactics used by these Threats (TTP):
+
+* Phishing, social engineering, business email compromise (BEC) scams, botnets, password attacks, exploit kits, malware, ransomware, break-ins
+> Phishing: Trying to get someone to click on a malicious link
+
+> Social Engineering: Lies or tricks to gain sensitive information, generally in person, email, or phone call
+
+> Botnets: Groups of ‘zombie’ computers that are used for DDOS attacks
+
+> Password Attacks: Includes phishing, credential harvesting, etc
+
+Vulnerability & Risk Cycle
+
+1. Risk **Identification**
+2. Risk **Analysis**
+3. Risk **Response**
+4. Risk **Mitigation**
+5. Risk **Reassessment**
+6. Go back to #1- Risk Identification
+
+Common Attacks
+
+* Malware, Phishing, MiTM, DoS (Denial of Service), SQL Inject, Cross-site Scripting (XSS), Zero Day, DNS Tunneling
+> MiTM (Man in The Middle): Eavesdrops on your conversations/searches - for protection, run PtP VPN
+
+> SQL Injection: SQL is a database entry software, if prompted for your name/password you can enter a SQL command instead to get extra information (if the SQL database is vulnerable)
+
