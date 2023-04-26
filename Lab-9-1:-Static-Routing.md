@@ -20,16 +20,29 @@
 > IP Address: 192.168.30.3
 
 > Default Gateway: 192.168.30.1
-Can you ping the Default Gateway?
-Yes
-Can you ping PC1?
-Yes
-Can you ping any other PC's (2-5)?
-No, it says the destination host is unreachable.
 
+2. Can you ping the Default Gateway?
+> Yes
+
+3. Can you ping PC1?
+> Yes
+
+4. Can you ping any other PC's (2-5)?
+> No, it says the destination host is unreachable.
+
+### Deliverable 2
+
+On R3, based on what you have configured for R1 and R2, configure R3 with static routes.
 
 ![Picture1](https://user-images.githubusercontent.com/90794089/227321706-ad1a36e3-e985-4680-978b-64a08cfb15e6.png)
 
+### Deliverable 3
+
+Ping PC0 to PC3
+
 ![Picture2](https://user-images.githubusercontent.com/90794089/227321816-7f4855e0-726e-4037-9511-0b6939bde514.png)
 
-Successful ping between PC0 & PC3
+#### Questions:
+
+1. Imagine a larger internet network with 25 different network segments (subnets). What would the challenge be with using "static routes"? 
+> You’d have to set up a lot of different networks to get it to work. Essentially, it is significantly less efficient. 
