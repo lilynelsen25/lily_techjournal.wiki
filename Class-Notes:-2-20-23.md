@@ -35,13 +35,16 @@
 
 > Discretionary Access Control (DAC)
 * Owner’s discretion.
-** They should grant permission to access, and exactly what they’re allowed to access.
+* They should grant permission to access, and exactly what they’re allowed to access.
 * Most common model in Unix/Microsoft
 * “Need to know”
-Access Control Lists
-Mandatory Access Control (MAC)
-Based on clearance levels → not about position 
-Role-Based Access Control (RBAC)
-Roles and responsibilities of an individual working in the organization → best for high employee turnover
-Attribute Based Access Control (ABAC)
-Uses multiple attributes about user and information to create clearances → not as straightforward but can be dynamic & customizable → more sense in modern implementations 
+* Access Control Lists
+
+> Mandatory Access Control (MAC)
+* Based on clearance levels → not about position
+ 
+> Role-Based Access Control (RBAC)
+* Roles and responsibilities of an individual working in the organization → best for high employee turnover
+
+> Attribute Based Access Control (ABAC)
+* Uses multiple attributes about user and information to create clearances → not as straightforward but can be dynamic & customizable → more sense in modern implementations 
