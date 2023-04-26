@@ -4,8 +4,8 @@
 
 ***
 
-# Topics
-## Glossary
+# Glossary
+## Terms & Software
 * [[PacketTracer]]
 * [[Wireshark]]
 * [[LAN]]
