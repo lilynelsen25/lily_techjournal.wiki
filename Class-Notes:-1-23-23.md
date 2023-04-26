@@ -42,3 +42,12 @@ Common Attacks
 
 > SQL Injection: SQL is a database entry software, if prompted for your name/password you can enter a SQL command instead to get extra information (if the SQL database is vulnerable)
 
+Cryptography and PKI (Public Key Infrastructure)
+
+* Symmetric Encryption: Uses a “secret” key to both encrypt and decrypt messages. The problem is sharing the key on untrusted channel
+* Asymmetric Encryption: Uses two keys. Either can encrypt, but the other must be used to decrypt
+* Cryptography is the study of securing information through the use of algorithms and codes. There are two main types of encryption: symmetric and asymmetric
+
+
+![Picture1](https://user-images.githubusercontent.com/90794089/234714415-a7b35d33-f7ac-4a8a-9699-dd70de0871f5.png)
+![Picture2](https://user-images.githubusercontent.com/90794089/234714422-7a32366a-9c03-4474-9ae7-bdab8f976a46.png)
