@@ -31,9 +31,9 @@ Screen capture of router IP settings.
 
 ### Deliverable 3
 
-![Picture5](https://user-images.githubusercontent.com/90794089/219826459-23ab6fd9-0153-4806-b7be-50c2fe4c984b.png)
-
 Screen capture of HELLO! pinging Ping Me.
+
+![Picture5](https://user-images.githubusercontent.com/90794089/219826459-23ab6fd9-0153-4806-b7be-50c2fe4c984b.png)
 
 ## Packet Capture Observation
 
