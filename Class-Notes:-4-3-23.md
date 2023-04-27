@@ -57,3 +57,80 @@ Connects one LAN to another LAN over Internet
 * Once VPN gateway receives encrypted data: it strips headers, decrypts content, then relays unencrypted data toward target host inside trusted LAN
 
 ![Picture4](https://user-images.githubusercontent.com/90794089/234724544-034757dc-b90a-4474-b3de-5001e29ba303.png)
+
+### Two Types
+
+* **Intranet-based:** Creates “single internal LAN” within an org via actual different locations + LANs using VPNs
+* **Extranet-based:** Multiple orgs create additional, but limited network access between themselves to share certain resources + access
+
+## VPNs and Firewalls Relationship:
+
+* VPN Firewall ensures that malicious intentions are impeded and only authentic traffic 
+* VPN and Firewall can be deployed separately & normally VPN is deployed after FW
+* First check of entry is firewall: FW provides proper policy & access check, then allows traffic to pass through VPN. Site-to-site VPNs are typically run through firewalls. 
+
+### VPN Protocols:
+
+VPN supports secured communication over public network: Each party should know how they securely communicate, how they encrypt data, and how they exchange decryption keys so that each party can transmit information securely. **VPN connection has two phases:**
+
+1. Both parties establish secured connection by identifying themselves as genuine parties & exchanging keys to support data encryption/decryption, & data integrity
+2. Data transfer happens with encrypted data, where only two parties know the keys
+
+VPN Protocols should include: Tunneling, Data Authentication, Data Integrity, Data Encryption, Anti-replay services
+
+> **Tunneling:** Encapsulation of one type of data packet within another data packet. A specific packet of one protocol is wrapped into another protocol, and then transmitted between a VPN client and VPN server
+* Example: IP packet is wrapped around PPTP (VPN protocol) & transmitted  PPTP is tunneling VPN protocol
+* PPTP protocol itself manages user authentication, data integrity, and data encryption/decryption
+> **Data Authenticity and Integrity:** Data authentication guarantees authenticity of two parties communicating with each other. It authenticates that data is actually being received from a genuine/legit user who has sent the data. Integrity means that data received has not been modified during transmission (Data in transit).
+
+> **Anti-Replay Services:** Services in which receiver device can reject duplicate packets or late arrival packets in order to protect against replay attacks
+
+> **Network Data Encryption:** Implementation of VPN is based upon one of the following protocols: 
+
+Site-to-Site | Remote Access
+-- | --
+Internet Protocol Security (IPSec) | Point to Point Transport Protocol (PPTP)
+Generics Routing Encapsulation (GRE) | Layer Two Protocol (L2TP)
+Multi-Protocol Label Switch (MPLS) | Cisco L2F
+  | SSL/TLS
+
+#### Point-to-Point Protocol (PPP)
+
+* Designed for simple links which transport packets between two point-to-point links, popular with dial up internet
+* These links provide full-duplex simultaneous bi-directional operation and delivered in order
+* It is intended to provide a common solution for easy connection of a wide variety of hosts, bridges, and routers
+* Layer 2 and initial designed for ISP to service dial-in lines
+* Had to assign addresses between endpoints (home and ISP) as well as ensure internet service was being given to paying user by authentications them
+
+![Picture1](https://user-images.githubusercontent.com/90794089/234736269-df9b17a3-4b9e-4e96-bdf1-5d1394929294.png)
+
+**PPTP died** because Microsoft made its own proprietary version, it became popular but had too many vulnerabilities
+
+**PPTP replaced by L2TP** 
+* layer 2 tunneling protocol, an extension of PPP. L2TP tunnels and connects, it does not encrypt. To encrypt, add IPSec. The IPSec protocol suite manages authentication, encryption, and key management
+
+## IPSEC 101: 
+
+There are 2 main security protocols: 
+
+> Authentication Header (AH): supports data integrity, authentication, and optional anti-replay services 
+* Provides authentication of the origin and integrity of the datagram transported between two systems using special hashing algorithm and unique key known only to sender and receiver
+* This key is exchanged during the initial phase of connection establishment and Security Association (SA) is established between the two devices to know how to perform the computation of the algorithm using unique key that has been exchanged during the initial phase, which none of the other systems can perform
+
+In Transport Mode – Source IP not modified, & AH added after original IP header
+
+In Tunnel Mode – New IPv4 header encapsulated in original IPv4 packet
+
+![Picture2](https://user-images.githubusercontent.com/90794089/234736469-648c23ed-d532-485f-bd73-f19308426d36.png)
+
+> Encapsulating Security Protocol (ESP): provides data confidentiality
+* May be used alone or with AH
+* Encryption algorithms are specified by the SA during negotiation phase
+* ESP is designed for use with symmetric encryption algorithms: DES, 3DES, RC5, RC4, & AES
+* ESP uses a shared key for encrypting and decrypting data, which is exchanged between the two parties
+
+In Transport Mode – IP payload is encrypted and the original headers are left intact
+
+In Tunnel Mode –, Entire original IP datagram is encrypted. However, new IP header is not included in the auth mechanism
+
+![Picture3](https://user-images.githubusercontent.com/90794089/234736669-edcfa64d-fb2e-44cc-906e-fca1acc2d2db.png)
