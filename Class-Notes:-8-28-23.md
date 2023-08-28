@@ -1,7 +1,5 @@
 # 08/28/23
 
-***
-
 ## Algorithm:
 
 * A finite set of executable instruction.
