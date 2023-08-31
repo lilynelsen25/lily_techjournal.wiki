@@ -2,4 +2,8 @@
 
 ## PyCharm & Python
 
-* Interpreter:
+* Interpreter: Translates the 1s & 0s into a language we understand.
+* PyCharm: 
+* Python: A scripting language, 
+
+### Set-Up
