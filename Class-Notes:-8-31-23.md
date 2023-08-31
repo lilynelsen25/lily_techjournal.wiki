@@ -4,4 +4,4 @@
 
 * Interpreter
 
-* * How python gives you results as you execute your code.
+** How python gives you results as you execute your code.
