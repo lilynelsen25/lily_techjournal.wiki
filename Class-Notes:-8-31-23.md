@@ -3,7 +3,7 @@
 ## PyCharm & Python
 
 * Interpreter: Translates the 1s & 0s into a language we understand.
-* PyCharm: 
+* PyCharm: A program installed for ease of access to programming in python.-
 * Python: A scripting language, 
 
 ## H: Drive
@@ -20,4 +20,21 @@
 
 ## Algorithm
 
+* A finite set of executable instruction.
+
+1. Givens
+2. Assumptions
+3. Goal
+
 * Steps must be in order.
+* Multiple goals means separate algorithms.
+* Focus on user needs.
+* You *have* to know who or what the computing agent is.
+
+### Algorithm Practice
+
+* Goal: Remove four aces from a deck of cards.
+* Givens:
+  * There's a deck of playing cards.
+  * Computing agent is human.
+  * C.A. knows a deck of playing cards.
