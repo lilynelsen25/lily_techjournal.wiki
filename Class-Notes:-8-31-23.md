@@ -3,4 +3,4 @@
 ## PyCharm & Python
 
 * Interpreter
-* * 
+  * 
