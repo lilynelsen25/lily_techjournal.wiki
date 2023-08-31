@@ -9,7 +9,8 @@
 ## H: Drive
 
 1. Only accessible on campus by normal means.
-2. 
+2. There's a way to access off campus.
+   * Look into that.
 
 ### Set-Up
 
