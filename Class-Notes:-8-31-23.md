@@ -20,4 +20,4 @@
 
 ## Algorithm
 
-*. 
+* Steps must be in order.
