@@ -27,24 +27,45 @@
 
 * Medical and financial information about the patient and patient’s family can be used to steal identities.
 * Also used for billing fraud and for purchasing drugs for resale.
+* Personal medical devices could be next target for attackers
 
-### Home wireless Networking Equipment
+#### Ransomware
+
+* How does it work?
+  * Hacker controls bots in a network, tries to engage with a machine.
+  * Leaves a Trojan, which looks for vulnerabilities in as many computers on a network.
+  * If not payed off, the systems will be encrypted and will not be decrypted until they are payed.
+
+#### Defense In Depth (DID)
+
+1. DMZ
+   * Demilitarized Zone 
+2. MZ
+   * Militarized Zone
+3. CORE
+   * Core functions
+4. REG
+   * Registry
+
+### Home Wireless Networking Equipment
+
 * Would allow attackers to launch malicious software against any device connected to the home network.
-
-### Vulnerability in 1.4 millions vehicles
-
-* Attackers could remotely control the cars.
-* Breaking into car’s electronic systems.
 
 ### Aircraft’s In-Flight Entertainment System (IFE)
 
-* Once connected to IFE he could access other systems on the plane.
+* Researcher was able to connect his laptop to an IFE.
+* Messages sent through chat feature in IFE.
 
-### Personal Medical Devices
+### Vehicle Vulnerabilities
 
-* Pacemakers, oxygen machines, etc.
-* Could be next target for attackers.
+* Attackers could remotely control cars.
+* Breaking into car’s electronic systems.
 
-### E-mail Account
+### E-Mail Vulnerabilities
 
 * Attacker sent bogus emails to account owner’s contacts asking them to wire money.
+* Don't share passwords via email.
+
+![image](https://github.com/lilynelsen25/lily_techjournal/assets/90794089/ca7e21ac-068e-4846-88e6-139545fcaa4c)
+
+**Table 1-1:** Selected security breaches involving personal information in a one-month period.
