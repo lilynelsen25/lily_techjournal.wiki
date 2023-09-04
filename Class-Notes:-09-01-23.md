@@ -66,6 +66,7 @@
 * Attacker sent bogus emails to account owner’s contacts asking them to wire money.
 * Don't share passwords via email.
 
-![image](https://github.com/lilynelsen25/lily_techjournal/assets/90794089/ca7e21ac-068e-4846-88e6-139545fcaa4c)
+![Screenshot 2023-09-04 183613](https://github.com/lilynelsen25/lily_techjournal/assets/90794089/f17253f6-572e-4e3a-860d-2128e71415dc)
+
 
 **Table 1-1:** Selected security breaches involving personal information in a one-month period.
