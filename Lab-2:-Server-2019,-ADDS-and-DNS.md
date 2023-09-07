@@ -22,4 +22,4 @@
 
 **Deliverable 4:** Your deliverable meets the submission [guidelines](https://docs.google.com/document/d/1Mbjso3I5UD5bAm2SZisjxO6aqM3ao9mRbqnbAAfjmto/edit).
 
-**Deliverable 5:** 
+**Deliverable 5:** Tech journal entry.
